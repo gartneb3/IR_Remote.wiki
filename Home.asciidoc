@@ -8,3 +8,10 @@ My group and I will be creating a custom pinball machine using a cardboard frame
 
 IR Remote:
 Starting the game, the user can choose what color they would like the pinball machine’s LEDs to be. If they choose to play with an opponent, the IR remote can be used to control a servo to attempt to block the ball from reaching the top of the pinball machine that has goals to receive the most points. If the player does not have an opponent, the servo will swing left and right on its own. To implement this, I will be using Arduino library resources that are avr compatible to control the IR remote and receiver. I will have to make modifications so that it can utilize all the necessary buttons on the remote to control the LEDs and the servo. I will also help with 3D printing components to attach the LEDs, servos, and other components onto the pinball machine.
+
+Updates:
+The focus of my individual project changed to add complexity and offer new features to the pinball machine. In regards to the IR remote, its utilization was changed to control the flippers, rather than the goalie. In regards to the goalie, rather than using the IR remote to add two-player functionality, a laptop and camera was utilized to use facial detection to control the goalie. 
+
+Final Individual Project Components:
+1. Flippers
+The flippers are 3D printed and use car lock actuators to move them. The actuators are connected to a L298N motor driver and a Arduino Uno to control them. A IR sensor is used with this to control which actuator is activated based on which button is pressed. 
