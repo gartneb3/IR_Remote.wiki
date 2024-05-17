@@ -7,7 +7,10 @@ My group and I will be creating a custom Mario themed pinball machine using a ca
 Final Individual Project Components:
 1. Flippers
 The flippers are 3D printed and use car lock actuators to move them. The actuators are connected to a L298N motor driver and a Arduino Uno to control them. A IR sensor is used with this to control which actuator is activated based on which button is pressed. When a button is pressed, the IR remote sends a unique signal to the receiver for the Arduino to control. In our project's case, the top left button activates the left flipper and the top right button activates the right flipper. You must wait for the flipper to retract before you can send a signal again so timing is key to succeed. The schematic below shows how to connect an actuator to the L298N and to the Arduino (Excluding the second one and the IR receiver). The second actuator can be wired similar to the first (using in3, in4, and enB on the L298N) and the IR receiver can be connected to any digital pin.
-![actuator](https://github.com/gartneb3/IR_Remote/assets/158392727/bc277441-a48b-4b58-93b0-b24ecadd744e)
+
+![actuator](https://github.com/gartneb3/IR_Remote/assets/158392727/89754e28-8d4c-45cb-b26f-f8da4e54ab3b)
+
+
 
 
 2. Goalie
