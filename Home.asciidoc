@@ -1,17 +1,20 @@
 
 ECE484 Final Individual Project Proposal
 
-IR Remote Control for LEDs and Two-Player Feature: Bradley Gartner
-
 Introduction:
-My group and I will be creating a custom pinball machine using a cardboard frame. This pinball machine will feature various pre-built and custom components using 3D printers. For our project, I will be focusing on utilizing an IR remote to control the LEDs and goalie for a two-player feature.
-
-IR Remote:
-Starting the game, the user can choose what color they would like the pinball machine’s LEDs to be. If they choose to play with an opponent, the IR remote can be used to control a servo to attempt to block the ball from reaching the top of the pinball machine that has goals to receive the most points. If the player does not have an opponent, the servo will swing left and right on its own. To implement this, I will be using Arduino library resources that are avr compatible to control the IR remote and receiver. I will have to make modifications so that it can utilize all the necessary buttons on the remote to control the LEDs and the servo. I will also help with 3D printing components to attach the LEDs, servos, and other components onto the pinball machine.
-
-Updates:
-The focus of my individual project changed to add complexity and offer new features to the pinball machine. In regards to the IR remote, its utilization was changed to control the flippers, rather than the goalie. In regards to the goalie, rather than using the IR remote to add two-player functionality, a laptop and camera was utilized to use facial detection to control the goalie. 
+My group and I will be creating a custom Mario themed pinball machine using a cardboard frame. This pinball machine will feature various pre-built and custom components using 3D printers. For our project, I will be focusing on utilizing an IR remote to control the flippers and making goalie that offers a two-player feature.
 
 Final Individual Project Components:
 1. Flippers
-The flippers are 3D printed and use car lock actuators to move them. The actuators are connected to a L298N motor driver and a Arduino Uno to control them. A IR sensor is used with this to control which actuator is activated based on which button is pressed. 
+The flippers are 3D printed and use car lock actuators to move them. The actuators are connected to a L298N motor driver and a Arduino Uno to control them. A IR sensor is used with this to control which actuator is activated based on which button is pressed. When a button is pressed, the IR remote sends a unique signal to the receiver for the Arduino to control. In our project's case, the top left button activates the left flipper and the top right button activates the right flipper. You must wait for the flipper to retract before you can send a signal again so timing is key to succeed. The schematic below shows how to connect an actuator to the L298N and to the Arduino (Excluding the second one and the IR receiver). The second actuator can be wired similar to the first (using in3, in4, and enB on the L298N) and the IR receiver can be connected to any digital pin.
+![actuator](https://github.com/gartneb3/IR_Remote/assets/158392727/61ec215c-9b8c-440f-8bb1-56f3c80d27b5)
+
+2. Goalie
+The goalie mechanism will be controlled by a laptop or Raspberry Pi an Arduino, and a servo for a two-player game experience. The servo will move the goalie left and right to block the ball's path, adding an extra challenge to the gameplay. The servo is controlled by the laptop or Raspberry Pi (we used the laptop for ours) and Arduino. The Laptop in this example runs a python script that uses machine learning to preform facial detection. One the second player's face is identified, it converts the camera's coordinates of the player's face into servo positions. That data is then sent through serial communication to the Arduino, which then controls the servo's movement. In return, the servo swivels to mimic the movements of the second player on the camera. You will need an extra power supply for the goalie. This can be done using a 4 AA battery case and a mini breadboard. You will need to wire the VCC and ground pins of the servo to the mini breadboard along with the VCC and ground of the power supply. You then will take another ground wire and connect it with one of the ground pins on the Arduino. The signal wire can be on any PWM pin on the Arduino.
+
+Struggles and Solutions:
+Struggles included getting the servo to move similarly to how the second player's head moves and controlling the actuators with an IR remote without overheating the L298N motor driver.
+ 
+Video Demonstration:
+
+Appendix:
