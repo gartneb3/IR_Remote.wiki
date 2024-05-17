@@ -11,6 +11,8 @@ Flippers:
 The flippers are 3D printed and use car lock actuators to move them. The actuators are connected to a L298N motor driver and a Arduino Uno to control them. A IR sensor is used with this to control which actuator is activated based on which button is pressed. When a button is pressed, the IR remote sends a unique signal to the receiver for the Arduino to control. In our project's case, the top left button activates the left flipper and the top right button activates the right flipper. You must wait for the flipper to retract before you can send a signal again so timing is key to succeed. The schematic below shows how to connect an actuator to the L298N and to the Arduino (Excluding the second one and the IR receiver). The second actuator can be wired similar to the first (using in3, in4, and enB on the L298N) and the IR receiver can be connected to any digital pin.
 
 ![actuator](https://github.com/gartneb3/IR_Remote/assets/158392727/365bf028-a1b8-4947-8042-cde9a166f753)
+![image](https://github.com/gartneb3/IR_Remote/assets/158392727/64acb56f-a093-4296-8d32-0e60026f3049)
+
 
 Goalie:
 
