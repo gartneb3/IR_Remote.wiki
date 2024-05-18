@@ -2,7 +2,7 @@
 ECE484 Final Individual Project Proposal
 
 Introduction:
-My group and I will be creating a custom Mario themed pinball machine using a cardboard frame. This pinball machine will feature various pre-built and custom components using 3D printers. For our project, I will be focusing on utilizing an IR remote to control the flippers and making goalie that offers a two-player feature.
+My group and I will be creating a custom Mario themed pinball machine using a cardboard frame. This pinball machine will feature various pre-built and custom components using 3D printers. For our project, I will be focusing on utilizing an IR remote to control the flippers and making a goalie that offers a two-player feature.
 
 ### Final Individual Project Components:
 
