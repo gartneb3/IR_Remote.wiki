@@ -12,6 +12,10 @@ The flippers are 3D printed and use car lock actuators to move them. The actuato
 
 ![actuator](https://github.com/gartneb3/IR_Remote/assets/158392727/365bf028-a1b8-4947-8042-cde9a166f753)
 
+The photo describes what parts are used for assembling this component and where it was placed on the pinball machine.
+
+![right](https://github.com/gartneb3/IR_Remote/assets/158392727/40cf3ae3-18c5-4ef5-b835-8dfd7c7e72ff)
+
 Goalie:
 
 The goalie mechanism will be controlled by a laptop or Raspberry Pi an Arduino, and a servo for a two-player game experience. The servo will move the goalie left and right to block the ball's path, adding an extra challenge to the gameplay. The servo is controlled by the laptop or Raspberry Pi (we used the laptop for ours) and Arduino. The Laptop in this example runs a python script that uses machine learning to preform facial detection. One the second player's face is identified, it converts the camera's coordinates of the player's face into servo positions. That data is then sent through serial communication to the Arduino, which then controls the servo's movement. In return, the servo swivels to mimic the movements of the second player on the camera. You will need an extra power supply for the goalie. This can be done using a 4 AA battery case and a mini breadboard. You will need to wire the VCC and ground pins of the servo to the mini breadboard along with the VCC and ground of the power supply. You then will take another ground wire and connect it with one of the ground pins on the Arduino. The signal wire can be on any PWM pin on the Arduino.
