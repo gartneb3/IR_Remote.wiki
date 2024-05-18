@@ -12,7 +12,7 @@ The flippers are 3D printed and use car lock actuators to move them. The actuato
 
 ![actuator](https://github.com/gartneb3/IR_Remote/assets/158392727/365bf028-a1b8-4947-8042-cde9a166f753)
 
-The photo describes what parts are used for assembling this component and where it was placed on the pinball machine.
+The photo below describes what parts are used for assembling this component and where it was placed on the pinball machine.
 
 ![right](https://github.com/gartneb3/IR_Remote/assets/158392727/40cf3ae3-18c5-4ef5-b835-8dfd7c7e72ff)
 
